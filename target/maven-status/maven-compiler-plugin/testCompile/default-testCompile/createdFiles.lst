@@ -1,0 +1,4 @@
+com\example\demo\selenium\UserUITest.class
+com\example\demo\unit\UserServiceUnitTest.class
+com\example\demo\e2e\UserControllerE2ETest.class
+com\example\demo\integration\UserServiceIT.class
